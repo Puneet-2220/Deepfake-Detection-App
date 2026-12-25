@@ -6,14 +6,19 @@ from PIL import Image
 import numpy as np
 import matplotlib.cm as cm
 import timm
+from huggingface_hub import hf_hub_download
 
 st.set_page_config(page_title="Deepfake Face Detector", page_icon="🕵️", layout="wide")
 
 @st.cache_resource
 def load_model():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    model_path = hf_hub_download(
+        repo_id="TechPuneet2220/deepfake-face-detection",
+        filename="best.pt"
+    )
     model = timm.create_model("efficientnet_b0", pretrained=False, num_classes=2).to(device)
-    model.load_state_dict(torch.load("best.pt", map_location=device, weights_only=False))
+    model.load_state_dict(torch.load(model_path, map_location=device, weights_only=False))
     model.eval()
     return model, device
 
