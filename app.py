@@ -11,7 +11,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # Load EfficientNet-B0 model
 model = timm.create_model("efficientnet_b0", pretrained=False, num_classes=2).to(device)
-model.load_state_dict(torch.load("best.pt", map_location=device))
+model.load_state_dict(torch.load("best.pt", map_location=device, weights_only=False))
 model.eval()
 
 tf = transforms.Compose([
