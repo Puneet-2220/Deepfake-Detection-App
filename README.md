@@ -26,4 +26,3 @@ Puneet
 - GitHub: [Puneet-2220](https://github.com/Puneet-2220)
 - LinkedIn: [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
 - Hugging Face: [TechPuneet2220](https://huggingface.co/TechPuneet2220)
-- Live App: [Deepfake Face Detector](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/)
