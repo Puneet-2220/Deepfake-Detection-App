@@ -2,8 +2,8 @@
 
 A Computer Vision & Deep Learning web application that detects whether a face image is **Real** or **Fake (AI-Generated / Manipulated)**, complete with **Grad-CAM visual explanations** showing which facial regions influenced the prediction.
 
-## 👉 [Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/) 
-## 🤗 [Model Weights (Hugging Face)](https://huggingface.co/TechPuneet2220/deepfake-face-detection)
+👉 **[Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/)**
+🤗 **[Model Weights (Hugging Face)](https://huggingface.co/TechPuneet2220/deepfake-face-detection)**
 
 ### Key Features:
 - **Deep Learning Model:** Fine-tuned **EfficientNet-B0** (PyTorch + `timm`) trained on the `xhlulu/140k-real-and-fake-faces` dataset.
