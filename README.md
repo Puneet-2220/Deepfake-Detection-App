@@ -6,12 +6,11 @@ Streamlit app for face image classification using a fine-tuned `efficientnet_b0`
 
 ## Setup
 
-```bash
-git clone [https://github.com/Puneet-2220/Deepfake-Detection-App.git](https://github.com/Puneet-2220/Deepfake-Detection-App.git)
+git clone https://github.com/Puneet-2220/Deepfake-Detection-App.git
 cd Deepfake-Detection-App
 pip install -r requirements.txt
 streamlit run app.py
-```
+
 
 ## Notes
 
