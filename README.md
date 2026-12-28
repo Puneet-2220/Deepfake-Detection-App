@@ -2,7 +2,8 @@
 
 Streamlit app for face image classification using a fine-tuned `efficientnet_b0` model (`timm` and PyTorch) with a Grad-CAM overlay. Model weights (`best.pt`) are downloaded from Hugging Face Hub on first load and cached for subsequent runs.
 
-[Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/) | [Model Weights](https://huggingface.co/TechPuneet2220/deepfake-face-detection)
+- [Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/)
+- [Model Weights](https://huggingface.co/TechPuneet2220/deepfake-face-detection)
 
 ## Setup
 
