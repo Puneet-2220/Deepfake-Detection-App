@@ -14,13 +14,15 @@ streamlit run app.py
 ```
 
 ## Notes
+
 - Dataset referenced: `xh1u1u/140k-real-and-fake-faces`
 - App flow: uploads an image, runs `efficientnet_b0` inference, shows the input beside a Grad-CAM overlay from `conv_head`, flags close scores as borderline, and cleans up forward/backward hooks in a `finally` block.
 - Stack: Python, PyTorch, Torchvision, `timm`, `huggingface_hub`, Streamlit, NumPy, Matplotlib, Pillow
 - Grad-CAM heatmaps can get noisy on heavily compressed images.
 
 ## Author
-Puneet — Final-Year AI and Data Science Student, Rajasthan Technical University  
+
+Puneet  
 - GitHub: [Puneet-2220](https://github.com/Puneet-2220)
 - LinkedIn: [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
 - Hugging Face: [TechPuneet2220](https://huggingface.co/TechPuneet2220)
